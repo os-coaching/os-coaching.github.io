@@ -53,6 +53,18 @@ footer{border-top:1px solid var(--line);padding:26px 20px 100px;text-align:cente
 .big{width:100%;max-width:440px;font-size:26px;padding:24px}
 .left{margin:18px 0 0;font-weight:600;font-size:19px}
 .ig{text-align:center}.ig .sub{margin:12px auto 24px}.line{display:inline-block;background:none;border:2px solid var(--blue)}.line:hover{background:#0061C4}
+.hero h1{font-size:clamp(40px,11.5vw,72px)!important}.hero .copy{padding:36px 20px}.hero .lede{margin:16px 0 22px}
+.shop{width:100%;max-width:440px;background:rgba(20,22,25,.94);border:1px solid #343941;border-radius:10px;padding:20px;text-align:left}
+.shop p{margin:0}.row{display:flex;align-items:center;gap:12px}.row b{font:800 50px/1 var(--display)}
+.tag{background:#FFF;color:#0B0C0E;font-weight:600;font-size:14px;padding:5px 10px;border-radius:4px}
+.shop .then{margin:8px 0 18px;color:#C3C8CF;font-size:16px}
+.stock{display:flex;align-items:center;gap:10px;font-weight:600;font-size:17px}
+.stock i{width:10px;height:10px;border-radius:50%;background:#FF9F0A;animation:pulse 1.8s infinite}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(255,159,10,.55)}70%,100%{box-shadow:0 0 0 9px rgba(255,159,10,0)}}
+.meter{height:7px;border-radius:4px;background:#343941;margin:10px 0 18px;overflow:hidden}.meter span{display:block;height:100%;width:calc(var(--left)/30*100%);background:#FF9F0A;border-radius:4px}
+.shop .big{max-width:none;font-size:23px;padding:20px;border-radius:6px}
+.ticks{list-style:none;display:flex;flex-wrap:wrap;justify-content:center;gap:6px 16px;margin:14px 0 0;padding:0;font-size:14px;color:#C3C8CF}.ticks li:before{content:"\2713";margin-right:5px;color:#fff}
+@media(prefers-reduced-motion:reduce){.stock i{animation:none}}
 </style>
 </head>
 <body>
@@ -60,9 +72,15 @@ footer{border-top:1px solid var(--line);padding:26px 20px 100px;text-align:cente
 <div class="hero"><div class="copy">
 <h1>Big<br><span class="hl">High Protein</span><br>Dinners</h1>
 <p class="lede">6 weeks of proper dinners, planned for you. 33 recipes, a shopping list for every week and every calorie worked out.</p>
-<p class="price"><b>£9.99</b><span>£14.99 after the first 30</span></p>
+<div class="shop">
+<div class="row"><b>£9.99</b><span class="tag">Launch price</span></div>
+<p class="then">Goes up to £14.99 after the first 30</p>
+<!-- after each sale: change 29 in both places below -->
+<p class="stock"><i></i>Only 29 left at this price</p>
+<div class="meter" style="--left:29" aria-hidden="true"><span></span></div>
 <a class="btn big" id="buy" href="https://buy.stripe.com/dRmfZbbVGai01Ls1XR63K0m">Get the PDF</a>
-<p class="left"><!-- change this number after each sale -->29 left at £9.99</p>
+<ul class="ticks"><li>Instant download</li><li>Secure checkout</li><li>Apple Pay</li></ul>
+</div>
 </div></div>
 <section class="alt ig"><div class="wrap">
 <h2>See me make them</h2>
