@@ -8,7 +8,7 @@
 <meta name="theme-color" content="#0B0C0E">
 <meta property="og:title" content="Big High Protein Dinners">
 <meta property="og:description" content="33 recipes, 6 weeks of dinners planned and a shopping list for every week.">
-<meta property="og:image" content="https://os-coaching.github.io/assets/img/v3-hero.webp">
+<meta property="og:image" content="https://os-coaching.github.io/assets/img/og.png">
 <link rel="icon" href="/assets/img/favicon-32.png">
 <link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
 <style>
@@ -43,38 +43,31 @@ footer{border-top:1px solid var(--line);padding:26px 20px 100px;text-align:cente
 .bar{position:fixed;inset:auto 0 0;padding:10px 16px calc(10px + env(safe-area-inset-bottom));background:var(--ink);border-top:1px solid var(--line);transform:translateY(110%);visibility:hidden;transition:transform .2s,visibility .2s}.bar.on{transform:none;visibility:visible}.bar .btn{padding:14px;max-width:520px;margin:0 auto}
 @media(min-width:760px){.hero{display:grid;grid-template-columns:1fr 1fr;max-width:1160px;margin:0 auto;align-items:center}.hero img{aspect-ratio:1/1}.copy{padding:48px}h1{font-size:62px}.food{grid-template-columns:repeat(3,1fr);gap:30px 20px}.food.real{grid-template-columns:repeat(2,1fr)}.pages{grid-auto-flow:row;grid-template-columns:repeat(3,1fr);margin:0;padding:0;overflow:visible}section{padding:76px 0}.end .btn{max-width:420px}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
+
+.hero{display:block!important;max-width:none!important;position:relative;overflow:hidden;background:radial-gradient(90% 60% at 50% 42%,#12233d 0,var(--ink) 75%)}
+.hero:before{content:"";position:absolute;inset:0;background:url(/assets/img/v4-logo.webp) center 24%/min(104vw,820px) auto no-repeat;opacity:.24}
+.hero .copy{position:relative;max-width:640px;margin:0 auto;min-height:min(100svh,860px);display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:48px 20px}
+.hero h1{font-size:clamp(46px,13vw,76px);line-height:1.1}
+.hero .lede{margin:20px 0 26px;color:#D5D9DE}
+.hero .price{flex-direction:column;align-items:center;gap:8px;margin:0 0 20px}.hero .price b{font-size:64px}.hero .price span{font-size:18px;color:#D5D9DE}
+.big{width:100%;max-width:440px;font-size:26px;padding:24px}
+.left{margin:18px 0 0;font-weight:600;font-size:19px}
+.ig{text-align:center}.ig .sub{margin:12px auto 24px}.line{display:inline-block;background:none;border:2px solid var(--blue)}.line:hover{background:#0061C4}
 </style>
 </head>
 <body>
-<header class="top"><a href="/" aria-label="OS Coaching home"><img src="/assets/img/logo.webp" alt="OS Coaching" width="92" height="64"></a></header>
 <main>
-<div class="hero">
-<img src="/assets/img/v3-hero.webp" alt="Oliver tucking into his chicken biryani" width="1200" height="1200">
-<div class="copy">
+<div class="hero"><div class="copy">
 <h1>Big<br><span class="hl">High Protein</span><br>Dinners</h1>
 <p class="lede">6 weeks of proper dinners, planned for you. 33 recipes, a shopping list for every week and every calorie worked out.</p>
-<p class="price"><b>£9.99</b><span>for the first 30 people, then £14.99</span></p>
-<a class="btn" id="buy" href="https://buy.stripe.com/dRmfZbbVGai01Ls1XR63K0m">Get the PDF</a>
-<p class="small">Pay by card, Apple Pay or PayPal. You get it straight after.</p>
+<p class="price"><b>£9.99</b><span>£14.99 after the first 30</span></p>
+<a class="btn big" id="buy" href="https://buy.stripe.com/dRmfZbbVGai01Ls1XR63K0m">Get the PDF</a>
+<p class="left"><!-- change this number after each sale -->29 left at £9.99</p>
 </div></div>
-<section class="alt"><div class="wrap">
-<h2>What you'll be cooking</h2>
-<p class="sub">Big plates, with the protein sorted.</p>
-<div class="food">
-<figure><img src="/assets/img/v3-biryani.webp" alt="One Pan Chicken Biryani" width="720" height="720" loading="lazy"><figcaption><strong>One Pan Chicken Biryani</strong><span>460 cals, 47g protein</span></figcaption></figure>
-<figure><img src="/assets/img/v3-mac.webp" alt="Honey Garlic Chicken Mac N Cheese" width="720" height="720" loading="lazy"><figcaption><strong>Honey Garlic Chicken Mac N Cheese</strong><span>675 cals, 68g protein</span></figcaption></figure>
-<figure><img src="/assets/img/v3-pesto.webp" alt="Cheesy Chicken Pesto Bake" width="720" height="720" loading="lazy"><figcaption><strong>Cheesy Chicken Pesto Bake</strong><span>560 cals, 57g protein</span></figcaption></figure>
-<figure><img src="/assets/img/v3-tikka.webp" alt="Chicken Tikka Masala" width="720" height="720" loading="lazy"><figcaption><strong>Chicken Tikka Masala</strong><span>520 cals, 49g protein</span></figcaption></figure>
-<figure><img src="/assets/img/v3-pizza.webp" alt="Chicken Crust Pizza" width="720" height="720" loading="lazy"><figcaption><strong>Chicken Crust Pizza</strong><span>465 cals, 55g protein</span></figcaption></figure>
-<figure><img src="/assets/img/v3-crumble.webp" alt="Berry &amp; Apple Crumble" width="720" height="720" loading="lazy"><figcaption><strong>Berry &amp; Apple Crumble</strong><span>240 cals, 16g protein</span></figcaption></figure>
-</div>
-<p class="note">Styled photos based on the meals I made. Yours will look a bit more homemade.</p>
-<h2 class="k">Straight from my kitchen</h2>
-<p class="sub">No styling on these two.</p>
-<div class="food real">
-<figure><img src="/assets/img/v2-fajita.webp" alt="Creamy Chicken Fajita Pasta" width="900" height="600" loading="lazy"><figcaption><strong>Creamy Chicken Fajita Pasta</strong><span>570 cals, 57g protein</span></figcaption></figure>
-<figure><img src="/assets/img/v2-oats.webp" alt="White Choc Raspberry Baked Oats" width="900" height="600" loading="lazy"><figcaption><strong>White Choc Raspberry Baked Oats</strong><span>460 cals, 42g protein</span></figcaption></figure>
-</div>
+<section class="alt ig"><div class="wrap">
+<h2>See me make them</h2>
+<p class="sub">You can find the recipes being cooked on my Instagram page.</p>
+<a class="btn line" href="https://www.instagram.com/ollieshawcoaching/">@ollieshawcoaching</a>
 </div></section>
 <section><div class="wrap">
 <h2>What you get</h2>
@@ -97,7 +90,6 @@ footer{border-top:1px solid var(--line);padding:26px 20px 100px;text-align:cente
 <details><summary>Can I cook it for more than one person?</summary><p>Yes. The plan is for one, so for two people double the amounts.</p></details>
 <details><summary>Do I need anything special in the kitchen?</summary><p>An oven, a hob, a microwave and some scales cover most of it. Four of the dinners use a slow cooker.</p></details>
 <details><summary>Is there a gym plan as well?</summary><p>You can add my 3 day full body split at checkout for £8.99. It's 3 sessions a week for 6 weeks, and I email it to you the same day.</p></details>
-<details><summary>Can I get a refund?</summary><p>Not if you change your mind. It's an instant download, so at checkout you agree to get it straight away and give up the 14 day right to cancel. If the file is faulty or doesn't open, message me on Instagram and I'll sort it.</p></details>
 </div>
 <a class="btn" href="https://buy.stripe.com/dRmfZbbVGai01Ls1XR63K0m">Get the PDF for £9.99</a>
 </div></section>
